@@ -1,10 +1,13 @@
-import bannerImg from "../../assets/photo-C8q0KQHG.webp";
+import React from "react";
+import { FaGithub } from "react-icons/fa";
 
-const ProjectCard = ({ title, main }) => {
+const ProjectCard = ({ title, main, image }) => {
   return (
     <div className="p-3 md:p-6 flex flex-col w-80 bg-[#0c0e19] shadow-xl shadow-slate-900 rounded-2xl">
       
-      <img className="p-4 rounded-xl" src={bannerImg} alt="Project banner" />
+      {image && (
+        <img className="p-4 rounded-xl" src={image} alt={title} />
+      )}
 
       <h3 className="px-4 text-xl md:text-2xl font-bold leading-normal">
         {title}
@@ -15,13 +18,13 @@ const ProjectCard = ({ title, main }) => {
       </p>
 
       <div className="mt-2 p-2 md:p-4 flex gap-2 md:gap-4">
-        <button className="transition-all duration-300 hover:scale-105 hover:opacity-85 text-white py-2 px-3 md:px-4 rounded-3xl bg-[#465697]">
-          Demo
-        </button>
-
-        <button className="transition-all duration-300 hover:scale-105 hover:opacity-85 text-white py-2 px-3 md:px-4 rounded-3xl bg-[#465697]">
-          Source Code
-        </button>
+        <a
+          href="https://github.com/sahilpanwalkar02-eng"
+          target="_blank"
+          className="text-white hover:opacity-80 hover:scale-110 transition-all duration-300"
+        >
+          <FaGithub size={28} />
+        </a>
       </div>
     </div>
   );

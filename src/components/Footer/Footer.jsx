@@ -21,7 +21,7 @@ const Footer = () => {
             </li>
             <li className='flex gap-1 items-center'>
                 <FaGithub />
-                github.com/username
+                github.com/sahilpanwalkar02-eng
             </li>
         </ul>
     </div>

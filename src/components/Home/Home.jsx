@@ -1,8 +1,11 @@
-import TextChange from "../TextChange"
+import TextChange from "../TextChange";
 
 const Home = () => {
   return (
-    <div className='text-white flex flex-col md:flex-row w-full justify-between items-center p-10 md:p-20'>
+    <section
+      id="home"
+      className='text-white flex flex-col md:flex-row w-full justify-between items-center p-10 md:p-20'
+    >
       <div className='md:w-2/4 md:pt-10'>
         <h1 className='text-3xl md:text-6xl font-bold leading-normal tracking-tighter'>
           <TextChange />
@@ -12,13 +15,31 @@ const Home = () => {
           a web development enthusiast continuously learning and building modern web projects.
         </p>
 
-        <button
-          className='mt-5 md:mt-10 text-white py-2 px-3 text-sm md:text-lg
-          md:py-2 md:px-4 transition-all duration-300 hover:opacity-85
-          hover:scale-105 font-semibold rounded-3xl bg-[#465697]'
-        >
-          Contact Me
-        </button>
+        <div className='flex gap-4 mt-6'>
+          <a
+            href='/Sahil_Resume.pdf'
+            download
+            className='text-white py-2 px-4 text-sm md:text-lg font-semibold rounded-3xl bg-[#465697] transition-all duration-300 hover:opacity-85 hover:scale-105'
+          >
+            Download Resume
+          </a>
+
+          <a
+            href='#Projects'
+            className='text-white py-2 px-4 text-sm md:text-lg font-semibold rounded-3xl border border-gray-400 transition-all duration-300 hover:bg-white hover:text-black hover:scale-105'
+          >
+            View Projects
+          </a>
+        </div>
+
+        <div className='flex gap-6 mt-6 text-lg'>
+          <a href='https://leetcode.com/u/Sahil_02122004/' target='_blank' className='hover:opacity-75'>
+            LeetCode
+          </a>
+          <a href='https://www.geeksforgeeks.org/profile/sahil1soty' target='_blank' className='hover:opacity-75'>
+            GFG
+          </a>
+        </div>
       </div>
 
       <div className='mt-10 md:mt-0'>
@@ -28,8 +49,8 @@ const Home = () => {
           alt='Developer illustration'
         />
       </div>
-    </div>
-  )
-}
+    </section>
+  );
+};
 
-export default Home
+export default Home;

@@ -1,5 +1,4 @@
-import React from "react"
-import ProjectCard from "./ProjectCard"
+import ProjectCard from "./ProjectCard";
 
 const Projects = () => {
   return (
@@ -10,20 +9,23 @@ const Projects = () => {
         <ProjectCard
           title="Virtual Museum Tour Website"
           main="A Virtual Museum Tour website built using React.js and component libraries."
+          image="/assets/Museum.png"
         />
 
         <ProjectCard
-          title="YouTube Clone"
-          main="A YouTube clone built with modern React and UI libraries."
+          title="Notes App"
+          main="A Notes App built with modern React and UI libraries."
+          image="/assets/Notes_app_proj.png"
         />
 
         <ProjectCard
-          title="Netflix Clone"
-          main="A Netflix-style UI built using Next.js and reusable components."
+          title="Card UI Design"
+          main="A Card UI built using React.js and reusable components."
+          image="/assets/Card_proj.png"
         />
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default Projects
+export default Projects;
